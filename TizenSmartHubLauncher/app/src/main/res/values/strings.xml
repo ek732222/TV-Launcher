@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Hub Launcher</string>
+    <string name="action_search">Поиск</string>
+    <string name="action_inputs">Источники</string>
+    <string name="action_settings">Настройки</string>
+    <string name="action_all_apps">Приложения</string>
+    <string name="title_all_apps">Все приложения</string>
+    <string name="menu_move">Переместить</string>
+    <string name="menu_unpin">Убрать из ленты</string>
+    <string name="menu_app_info">О приложении</string>
+    <string name="menu_cancel">Отмена</string>
+    <string name="pinned_toast">«%1$s» закреплено в Smart Hub</string>
+    <string name="move_hint">Стрелки влево/вправо — переместить, ОК — зафиксировать</string>
+</resources>

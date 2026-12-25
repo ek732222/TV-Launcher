@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_context_menu"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/tvMenuTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnMove"
+        style="@style/ContextMenuButton"
+        android:text="@string/menu_move" />
+
+    <Button
+        android:id="@+id/btnUnpin"
+        style="@style/ContextMenuButton"
+        android:text="@string/menu_unpin" />
+
+    <Button
+        android:id="@+id/btnAppInfo"
+        style="@style/ContextMenuButton"
+        android:text="@string/menu_app_info" />
+
+    <Button
+        android:id="@+id/btnCancel"
+        style="@style/ContextMenuButton"
+        android:text="@string/menu_cancel" />
+</LinearLayout>
